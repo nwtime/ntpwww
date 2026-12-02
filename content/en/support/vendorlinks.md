@@ -31,7 +31,7 @@ institutional membership, visit [Network Time Foundation](https://www.nwtime.org
 
 #### Non-Member Vendors
 
-* [Alvian Networks](https://www.alviannetworks.com/)
+* [Alvian Networks](https://alviannetworks.com/)
   : A Canadian developer of precision GNSS-based network timing and timing integrity solutions for telecommunications, utilities, 
   enterprise networks, and critical infrastructure. Alvian's Edge Node platform combines network time synchronization with GNSS 
   integrity monitoring, anomaly detection, and infrastructure assurance capabilities.

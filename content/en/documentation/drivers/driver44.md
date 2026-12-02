@@ -29,7 +29,8 @@ type: archives
 
 #### Description
 
-The `refclock_neoclock4x` driver supports the [NeoClock4X receiver](https://www.neol.com/en/products/neoclock/) available from Neol S.A.S. The receiver is available as a DCF77 or TDF receiver. Both receivers have the same output string.
+The `refclock_neoclock4x` driver supports the [NeoClock4X receiver](https://www.neol.com/en/home/) available from Neol S.A.S. The 
+receiver is available as a DCF77 or TDF receiver. Both receivers have the same output string.
 
 * * *
 
