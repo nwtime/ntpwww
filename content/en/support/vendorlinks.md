@@ -85,6 +85,11 @@ institutional membership, visit [Network Time Foundation](https://www.nwtime.org
   [PTP servers](https://www.polynet.hu/network-synchronization/ptpgm1010-ieee-1588v2-grandmaster-clock-tdm-sync-support/), with 
   integrated GNSS receivers and rubidium modules.
 
+* [Signals and Systems (India) Pvt. Ltd. (SANDS)](https://www.sandsindia.com/)
+  : Signals and Systems (India) Pvt. Ltd. (SANDS) is an Indian manufacturer of precision time synchronization solutions, including 
+  GNSS-based Stratum 1 NTP Time Servers. Its SYNTIME series supports NTP/SNTP, PTP/IEEE 1588, IRIG-B, 1PPS and serial time outputs, 
+  serving applications in power utilities, substations, industrial automation, telecommunications and IT infrastructure.
+
 * [Softros Systems](https://nts.softros.com/)
   : Since 2000, specializes in developing time synchronization software package that includes [ntp server](https://nts.softros.com/server/) 
   and [ntp client](https://nts.softros.com/client/) applications for Windows.
