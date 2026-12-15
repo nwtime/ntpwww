@@ -87,8 +87,9 @@ institutional membership, visit [Network Time Foundation](https://www.nwtime.org
 
 * [Signals and Systems (India) Pvt. Ltd. (SANDS)](https://www.sandsindia.com/)
   : Signals and Systems (India) Pvt. Ltd. (SANDS) is an Indian manufacturer of precision time synchronization solutions, including 
-  GNSS-based Stratum 1 NTP Time Servers. Its SYNTIME series supports NTP/SNTP, PTP/IEEE 1588, IRIG-B, 1PPS and serial time outputs, 
-  serving applications in power utilities, substations, industrial automation, telecommunications and IT infrastructure.
+  GNSS-based Stratum 1 [NTP Time Servers](https://www.sandsindia.com/ntp-server/). Its SYNTIME series supports NTP/SNTP, PTP/IEEE 1588, 
+  IRIG-B, 1PPS and serial time outputs, serving applications in power utilities, substations, industrial automation, telecommunications 
+  and IT infrastructure.
 
 * [Softros Systems](https://nts.softros.com/)
   : Since 2000, specializes in developing time synchronization software package that includes [ntp server](https://nts.softros.com/server/) 
