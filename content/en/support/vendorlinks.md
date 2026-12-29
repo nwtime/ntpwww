@@ -95,6 +95,10 @@ institutional membership, visit [Network Time Foundation](https://www.nwtime.org
   : Since 2000, specializes in developing time synchronization software package that includes [ntp server](https://nts.softros.com/server/) 
   and [ntp client](https://nts.softros.com/client/) applications for Windows.
 
+* [TIANLIANG Technology (Beijing Shengtianliang Technology Development Co., Ltd.)](https://www.hujiaotong.com.cn)
+  : A Beijing-based manufacturer of NTP network time servers and synchronized clock systems supporting GPS, BeiDou, GLONASS and Galileo 
+  satellite timing, for data centers, hospitals, airports, industrial automation, schools and laboratories.
+
 * [TimeTools](https://timetoolsltd.com/)
   : A UK manufacturer of computer and computer network time synchronisation devices. Solutions include dedicated ntp servers and ntp 
   reference clock time servers for PCs.
